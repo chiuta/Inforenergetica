@@ -6,5 +6,5 @@ const n = r => (h.match(r) || []).length;
 t('DOI Jain & Mills în 8 limbi (+ro)', n(/10\.1007\/s12529-009-9062-4/g) >= 8);
 t('sursa MSK BioResonance în 8 limbi (+ro)', n(/mskcc\.org\/cancer-care\/integrative-medicine\/herbs\/bioresonance-therapy \(page updated 25 Feb 2021/g) >= 8);
 t('„sursă de completat" pentru inforenergetică păstrat', /Inforenergetică \/ inforenergetică[^<]*sursă de completat/.test(h));
-t('versiune 2.1.3', JSON.parse(fs.readFileSync(path.join(HERE, '..', 'app.json'), 'utf8')).version === '2.1.3');
+t('versiunea din app.json = application-version din index.html', JSON.parse(fs.readFileSync(path.join(HERE, '..', 'app.json'), 'utf8')).version === (fs.readFileSync(path.join(HERE, '..', 'index.html'), 'utf8').match(/name="application-version" content="([^"]+)"/) || [])[1]);
 console.log(`\n${ok} reușite, ${bad} eșuate`); process.exit(bad ? 1 : 0);
