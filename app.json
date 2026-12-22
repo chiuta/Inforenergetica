@@ -20,13 +20,13 @@
     "inforenergetica-jurnal-pastrat",
     "inforenergetica-lang"
   ],
-  "sizeBytes": 1365039,
-  "sha256": "fe2d2a8a59cb18c43ab72baef2d7b40843c4e43807a0a537257c714b64fce8fb",
+  "sizeBytes": 1367477,
+  "sha256": "9f5f7e09d08102d7052426eca409891917dddbf95523cc6b6c9b4ba99d12874e",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×7",
+      "script-src": "sha256×8",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "base-uri": "'none'",
