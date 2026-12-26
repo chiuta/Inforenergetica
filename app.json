@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "inforenergetica",
   "name": "Inforenergetica — curs interactiv",
-  "version": "2.1.4",
-  "updated": "2026-11-30",
+  "version": "2.2.0",
+  "updated": "2026-12-26",
   "description": "Curs interactiv despre inforenergetică: concepte fundamentale, treisprezece grade și nivelul suprem IOS, glosar și autoevaluare. Document educațional despre o practică neconvențională, fără validare științifică; nu este sfat medical. Aplicație offline, fără frontiere.",
   "egress": [],
   "permissions": [
@@ -20,8 +20,8 @@
     "inforenergetica-jurnal-pastrat",
     "inforenergetica-lang"
   ],
-  "sizeBytes": 1372471,
-  "sha256": "19a71071af64b66393e3e006bb9d975288a1567bd1cb3791aba08c1a9cf0ddd5",
+  "sizeBytes": 1373150,
+  "sha256": "b85860832fd97ec74e2512aa31740bf8f71c2a96dc3018499de230ad57a6e6a1",
   "csp": {
     "present": true,
     "directives": {
